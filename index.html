@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the number </title>
+    <style>
+        body{
+        background-color: #1e1e1e;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        }
+        #wrapper{
+        background-color: #555;
+        padding: 40px;
+        text-align: center;
+        width: 450px;
+        border-radius: 10px;
+        }
+        #guess{
+        display: block;
+        font-size: 40px;
+        margin-bottom: 20px;
+        }
+        .guessField{
+        width: 250px;
+        height: 40px;
+        font-size: 18px;
+        text-align: center;
+        border: 3px solid #999;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        }
+        .guessSubmit{
+        display: block;
+        margin: auto;
+        padding: 10px 25px;
+        font-size: 16px;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        }
+        .guessSubmit:hover{
+        background-color: #333;
+        }
+
+
+        .resultParas{
+        margin-top: 25px;
+         font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+<div id="wrapper">
+    <h2>Number Guessing Game</h2>
+   
+    <h3>Try and Guess a random number between 1 and 100.</h3>
+    <h3>You have 10 attempts to guess the right number.</h3>
+    </br>
+     <form class="form">
+    <label for="guessField" id="guess">Guess a Number</label>
+    <input type="text" id="guessField" class="guessField">
+    <input type="submit" id="subt" value="Submit guess" class="guessSubmit">
+    </form>
+
+    <div class="resultParas"> 
+        <p>previous Guesses: <span class="guesses"></span></p>
+        <p>Guesses Remaining: <span class="lastResult">10</span></p>
+        <p class="lowOrHi"></p>
+    </div>
+
+</div>
+
+    <script src="index.js"></script>
+</body>
+</html>
